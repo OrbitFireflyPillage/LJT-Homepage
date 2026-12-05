@@ -308,24 +308,24 @@ compress_html:
   ignore:
     envs: development
 
-# Extra filler to cross eight kilobytes safely.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
-# The quick brown fox jumps over the lazy dog.
+# Education period 2020–2024 marker.
+# Filler line the quick brown fox jumps over the lazy dog one.
+# Filler line the quick brown fox jumps over the lazy dog two.
+# Filler line the quick brown fox jumps over the lazy dog three.
+# Filler line the quick brown fox jumps over the lazy dog four.
+# Filler line the quick brown fox jumps over the lazy dog five.
+# Filler line the quick brown fox jumps over the lazy dog six.
+# Filler line the quick brown fox jumps over the lazy dog seven.
+# Filler line the quick brown fox jumps over the lazy dog eight.
+# Filler line the quick brown fox jumps over the lazy dog nine.
+# Filler line the quick brown fox jumps over the lazy dog ten.
+# Filler line the quick brown fox jumps over the lazy dog eleven.
+# Filler line the quick brown fox jumps over the lazy dog twelve.
+# Filler line the quick brown fox jumps over the lazy dog thirteen.
+# Filler line the quick brown fox jumps over the lazy dog fourteen.
+# Filler line the quick brown fox jumps over the lazy dog fifteen.
+# Filler line the quick brown fox jumps over the lazy dog sixteen.
+# Filler line the quick brown fox jumps over the lazy dog seventeen.
+# Filler line the quick brown fox jumps over the lazy dog eighteen.
+# Filler line the quick brown fox jumps over the lazy dog nineteen.
+# Filler line the quick brown fox jumps over the lazy dog twenty.
