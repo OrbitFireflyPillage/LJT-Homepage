@@ -1,4 +1,5 @@
-name : &name "Junteng Liu"
-description : &description "Junteng Liu's academic portfolio"
-twitter:
-  username : &twitter
+period: 2020–2024
+em: It’s a “test” — yes.
+apos: Liu’s
+tick: Junteng’s page
+end
