@@ -1,5 +1,2 @@
-# Basic Site Settings
-locale                   : "en-US"
-site_theme               : "default"
-title                    : "Junteng Liu"
-url                      : https://orbitfireflypillage.github.io
+title: "Junteng Liu"
+url: https://orbitfireflypillage.github.io # The base hostname and protocol for your site
