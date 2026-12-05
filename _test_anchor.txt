@@ -1,230 +1,162 @@
-# Filler line the quick brown fox jumps over the lazy dog number one.
-# Filler line the quick brown fox jumps over the lazy dog number two.
-# Filler line the quick brown fox jumps over the lazy dog number three.
-# Filler line the quick brown fox jumps over the lazy dog number four.
-# Filler line the quick brown fox jumps over the lazy dog number five.
-# Filler line the quick brown fox jumps over the lazy dog number six.
-# Filler line the quick brown fox jumps over the lazy dog number seven.
-# Filler line the quick brown fox jumps over the lazy dog number eight.
-# Filler line the quick brown fox jumps over the lazy dog number nine.
-# Filler line the quick brown fox jumps over the lazy dog number ten.
-# Filler line the quick brown fox jumps over the lazy dog number eleven.
-# Filler line the quick brown fox jumps over the lazy dog number twelve.
-# Filler line the quick brown fox jumps over the lazy dog number thirteen.
-# Filler line the quick brown fox jumps over the lazy dog number fourteen.
-# Filler line the quick brown fox jumps over the lazy dog number fifteen.
-# Filler line the quick brown fox jumps over the lazy dog number sixteen.
-# Filler line the quick brown fox jumps over the lazy dog number seventeen.
-# Filler line the quick brown fox jumps over the lazy dog number eighteen.
-# Filler line the quick brown fox jumps over the lazy dog number nineteen.
-# Filler line the quick brown fox jumps over the lazy dog number twenty.
-# Filler line the quick brown fox jumps over the lazy dog number twenty one.
-# Filler line the quick brown fox jumps over the lazy dog number twenty two.
-# Filler line the quick brown fox jumps over the lazy dog number twenty three.
-# Filler line the quick brown fox jumps over the lazy dog number twenty four.
-# Filler line the quick brown fox jumps over the lazy dog number twenty five.
-# Filler line the quick brown fox jumps over the lazy dog number twenty six.
-# Filler line the quick brown fox jumps over the lazy dog number twenty seven.
-# Filler line the quick brown fox jumps over the lazy dog number twenty eight.
-# Filler line the quick brown fox jumps over the lazy dog number twenty nine.
-# Filler line the quick brown fox jumps over the lazy dog number thirty.
-# Filler line the quick brown fox jumps over the lazy dog number thirty one.
-# Filler line the quick brown fox jumps over the lazy dog number thirty two.
-# Filler line the quick brown fox jumps over the lazy dog number thirty three.
-# Filler line the quick brown fox jumps over the lazy dog number thirty four.
-# Filler line the quick brown fox jumps over the lazy dog number thirty five.
-# Filler line the quick brown fox jumps over the lazy dog number thirty six.
-# Filler line the quick brown fox jumps over the lazy dog number thirty seven.
-# Filler line the quick brown fox jumps over the lazy dog number thirty eight.
-# Filler line the quick brown fox jumps over the lazy dog number thirty nine.
-# Filler line the quick brown fox jumps over the lazy dog number forty.
-# Filler line the quick brown fox jumps over the lazy dog number forty one.
-# Filler line the quick brown fox jumps over the lazy dog number forty two.
-# Filler line the quick brown fox jumps over the lazy dog number forty three.
-# Filler line the quick brown fox jumps over the lazy dog number forty four.
-# Filler line the quick brown fox jumps over the lazy dog number forty five.
-# Filler line the quick brown fox jumps over the lazy dog number forty six.
-# Filler line the quick brown fox jumps over the lazy dog number forty seven.
-# Filler line the quick brown fox jumps over the lazy dog number forty eight.
-# Filler line the quick brown fox jumps over the lazy dog number forty nine.
-# Filler line the quick brown fox jumps over the lazy dog number fifty.
-# Filler line the quick brown fox jumps over the lazy dog number fifty one.
-# Filler line the quick brown fox jumps over the lazy dog number fifty two.
-# Filler line the quick brown fox jumps over the lazy dog number fifty three.
-# Filler line the quick brown fox jumps over the lazy dog number fifty four.
-# Filler line the quick brown fox jumps over the lazy dog number fifty five.
-# Filler line the quick brown fox jumps over the lazy dog number fifty six.
-# Filler line the quick brown fox jumps over the lazy dog number fifty seven.
-# Filler line the quick brown fox jumps over the lazy dog number fifty eight.
-# Filler line the quick brown fox jumps over the lazy dog number fifty nine.
-# Filler line the quick brown fox jumps over the lazy dog number sixty.
-# Filler line the quick brown fox jumps over the lazy dog number sixty one.
-# Filler line the quick brown fox jumps over the lazy dog number sixty two.
-# Filler line the quick brown fox jumps over the lazy dog number sixty three.
-# Filler line the quick brown fox jumps over the lazy dog number sixty four.
-# Filler line the quick brown fox jumps over the lazy dog number sixty five.
-# Filler line the quick brown fox jumps over the lazy dog number sixty six.
-# Filler line the quick brown fox jumps over the lazy dog number sixty seven.
-# Filler line the quick brown fox jumps over the lazy dog number sixty eight.
-# Filler line the quick brown fox jumps over the lazy dog number sixty nine.
-# Filler line the quick brown fox jumps over the lazy dog number seventy.
-# Filler line the quick brown fox jumps over the lazy dog number seventy one.
-# Filler line the quick brown fox jumps over the lazy dog number seventy two.
-# Filler line the quick brown fox jumps over the lazy dog number seventy three.
-# Filler line the quick brown fox jumps over the lazy dog number seventy four.
-# Filler line the quick brown fox jumps over the lazy dog number seventy five.
-# Filler line the quick brown fox jumps over the lazy dog number seventy six.
-# Filler line the quick brown fox jumps over the lazy dog number seventy seven.
-# Filler line the quick brown fox jumps over the lazy dog number seventy eight.
-# Filler line the quick brown fox jumps over the lazy dog number seventy nine.
-# Filler line the quick brown fox jumps over the lazy dog number eighty.
-# Filler line the quick brown fox jumps over the lazy dog number eighty one.
-# Filler line the quick brown fox jumps over the lazy dog number eighty two.
-# Filler line the quick brown fox jumps over the lazy dog number eighty three.
-# Filler line the quick brown fox jumps over the lazy dog number eighty four.
-# Filler line the quick brown fox jumps over the lazy dog number eighty five.
-# Filler line the quick brown fox jumps over the lazy dog number eighty six.
-# Filler line the quick brown fox jumps over the lazy dog number eighty seven.
-# Filler line the quick brown fox jumps over the lazy dog number eighty eight.
-# Filler line the quick brown fox jumps over the lazy dog number eighty nine.
-# Filler line the quick brown fox jumps over the lazy dog number ninety.
-# Filler line the quick brown fox jumps over the lazy dog number ninety one.
-# Filler line the quick brown fox jumps over the lazy dog number ninety two.
-# Filler line the quick brown fox jumps over the lazy dog number ninety three.
-# Filler line the quick brown fox jumps over the lazy dog number ninety four.
-# Filler line the quick brown fox jumps over the lazy dog number ninety five.
-# Filler line the quick brown fox jumps over the lazy dog number ninety six.
-# Filler line the quick brown fox jumps over the lazy dog number ninety seven.
-# Filler line the quick brown fox jumps over the lazy dog number ninety eight.
-# Filler line the quick brown fox jumps over the lazy dog number ninety nine.
-# Filler line the quick brown fox jumps over the lazy dog number one hundred.
-# Filler line the quick brown fox jumps over the lazy dog number one o one.
-# Filler line the quick brown fox jumps over the lazy dog number one o two.
-# Filler line the quick brown fox jumps over the lazy dog number one o three.
-# Filler line the quick brown fox jumps over the lazy dog number one o four.
-# Filler line the quick brown fox jumps over the lazy dog number one o five.
-# Filler line the quick brown fox jumps over the lazy dog number one o six.
-# Filler line the quick brown fox jumps over the lazy dog number one o seven.
-# Filler line the quick brown fox jumps over the lazy dog number one o eight.
-# Filler line the quick brown fox jumps over the lazy dog number one o nine.
-# Filler line the quick brown fox jumps over the lazy dog number one ten.
-# Filler line the quick brown fox jumps over the lazy dog number one eleven.
-# Filler line the quick brown fox jumps over the lazy dog number one twelve.
-# Filler line the quick brown fox jumps over the lazy dog number one thirteen.
-# Filler line the quick brown fox jumps over the lazy dog number one fourteen.
-# Filler line the quick brown fox jumps over the lazy dog number one fifteen.
-# Filler line the quick brown fox jumps over the lazy dog number one sixteen.
-# Filler line the quick brown fox jumps over the lazy dog number one seventeen.
-# Filler line the quick brown fox jumps over the lazy dog number one eighteen.
-# Filler line the quick brown fox jumps over the lazy dog number one nineteen.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty one.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty two.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty three.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty four.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty five.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty six.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty seven.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty eight.
-# Filler line the quick brown fox jumps over the lazy dog number one twenty nine.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty one.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty two.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty three.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty four.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty five.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty six.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty seven.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty eight.
-# Filler line the quick brown fox jumps over the lazy dog number one thirty nine.
-# Filler line the quick brown fox jumps over the lazy dog number one forty.
-# Filler line the quick brown fox jumps over the lazy dog number one forty one.
-# Filler line the quick brown fox jumps over the lazy dog number one forty two.
-# Filler line the quick brown fox jumps over the lazy dog number one forty three.
-# Filler line the quick brown fox jumps over the lazy dog number one forty four.
-# Filler line the quick brown fox jumps over the lazy dog number one forty five.
-# Filler line the quick brown fox jumps over the lazy dog number one forty six.
-# Filler line the quick brown fox jumps over the lazy dog number one forty seven.
-# Filler line the quick brown fox jumps over the lazy dog number one forty eight.
-# Filler line the quick brown fox jumps over the lazy dog number one forty nine.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty one.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty two.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty three.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty four.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty five.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty six.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty seven.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty eight.
-# Filler line the quick brown fox jumps over the lazy dog number one fifty nine.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty one.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty two.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty three.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty four.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty five.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty six.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty seven.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty eight.
-# Filler line the quick brown fox jumps over the lazy dog number one sixty nine.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy one.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy two.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy three.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy four.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy five.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy six.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy seven.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy eight.
-# Filler line the quick brown fox jumps over the lazy dog number one seventy nine.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty one.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty two.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty three.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty four.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty five.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty six.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty seven.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty eight.
-# Filler line the quick brown fox jumps over the lazy dog number one eighty nine.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety one.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety two.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety three.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety four.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety five.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety six.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety seven.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety eight.
-# Filler line the quick brown fox jumps over the lazy dog number one ninety nine.
-# Filler line the quick brown fox jumps over the lazy dog number two hundred.
-# Filler line the quick brown fox jumps over the lazy dog number two o one.
-# Filler line the quick brown fox jumps over the lazy dog number two o two.
-# Filler line the quick brown fox jumps over the lazy dog number two o three.
-# Filler line the quick brown fox jumps over the lazy dog number two o four.
-# Filler line the quick brown fox jumps over the lazy dog number two o five.
-# Filler line the quick brown fox jumps over the lazy dog number two o six.
-# Filler line the quick brown fox jumps over the lazy dog number two o seven.
-# Filler line the quick brown fox jumps over the lazy dog number two o eight.
-# Filler line the quick brown fox jumps over the lazy dog number two o nine.
-# Filler line the quick brown fox jumps over the lazy dog number two ten.
-# Filler line the quick brown fox jumps over the lazy dog number two eleven.
-# Filler line the quick brown fox jumps over the lazy dog number two twelve.
-# Filler line the quick brown fox jumps over the lazy dog number two thirteen.
-# Filler line the quick brown fox jumps over the lazy dog number two fourteen.
-# Filler line the quick brown fox jumps over the lazy dog number two fifteen.
-# Filler line the quick brown fox jumps over the lazy dog number two sixteen.
-# Filler line the quick brown fox jumps over the lazy dog number two seventeen.
-# Filler line the quick brown fox jumps over the lazy dog number two eighteen.
-# Filler line the quick brown fox jumps over the lazy dog number two nineteen.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty one.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty two.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty three.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty four.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty five.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty six.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty seven.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty eight.
-# Filler line the quick brown fox jumps over the lazy dog number two twenty nine.
-# Filler line the quick brown fox jumps over the lazy dog number two thirty.
+# Reading Files
+include:
+  - .htaccess
+  - _pages
+  - files
+exclude:
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .github
+  - .jekyll-assets-cache
+  - .sass-cache
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - CHANGELOG
+  - Capfile
+  - config
+  - Dockerfile
+  - Gemfile
+  - Gruntfile.js
+  - gulpfile.js
+  - LICENSE
+  - local
+  - log
+  - node_modules
+  - package.json*
+  - Rakefile
+  - README
+  - tmp
+  - vendor
+keep_files:
+  - .git
+  - .svn
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+
+# Conversion
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+
+# Markdown Processing
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  header_links: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+
+# These settings control the types of collections used by the template
+collections:
+  teaching:
+    output: true
+    permalink: /:collection/:path/
+  publications:
+    output: true
+    permalink: /:collection/:path/
+  portfolio:
+    output: true
+    permalink: /:collection/:path/
+  talks:
+    output: true
+    permalink: /:collection/:path/
+
+
+# These settings control how pages and collections are included in the site
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+  # _teaching
+  - scope:
+      path: ""
+      type: teaching
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
+  # _publications
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
+  # _portfolio
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+      author_profile: true
+      comment: true
+  # _talks
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+      author_profile: true
+      share: true
+
+
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+
+
+# Outputting
+permalink: /:categories/:title/
+# paginate: 5 # amount of posts to show
+# paginate_path: /page:num/
+timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-gist
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
+
+# Mimic GitHub Pages with --safe
+whitelist:
+  - jekyll-feed
+  - jekyll-gist
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
